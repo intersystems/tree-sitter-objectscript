@@ -247,6 +247,7 @@
   (keyword_return)
   (keyword_if)
   (keyword_old_if)
+  (keyword_old_for)
   (keyword_elseif)
   (keyword_else)
   (keyword_oldelse)
