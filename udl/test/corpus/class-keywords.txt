@@ -2872,6 +2872,79 @@ Class Test.SqlTableNameKeywordCase [ sQlTaBlEnAmE = MyTable ]
     (class_body)))
 
 ===
+class keyword - SqlSchemaName simple
+===
+Class Test.SqlSchemaNameSimple [ SqlSchemaName = MySchema ]
+{
+}
+---
+
+(source_file
+  (class_definition
+    (keyword_class)
+    (class_name
+      (identifier))
+    (class_keyword
+      (query_name))
+    (class_body)))
+
+===
+class keyword - SqlSchemaName with underscore
+===
+Class Test.SqlSchemaNameUnderscore [ SqlSchemaName = My_Schema ]
+{
+}
+---
+
+(source_file
+  (class_definition
+    (keyword_class)
+    (class_name
+      (identifier))
+    (class_keyword
+      (query_name))
+    (class_body)))
+
+===
+class keyword - SqlSchemaName in a keyword list
+===
+Class Test.SqlSchemaNameList Extends %RegisteredObject [ Abstract, SqlSchemaName = My_Schema ]
+{
+}
+---
+
+(source_file
+  (class_definition
+    (keyword_class)
+    (class_name
+      (identifier))
+    (class_extends
+      (keyword_extends)
+      (class_name
+        (identifier)))
+    (class_keyword)
+    (class_keyword
+      (query_name))
+    (class_body)))
+
+===
+class keyword - SqlSchemaName keyword case-insensitive
+===
+Class Test.SqlSchemaNameKeywordCase [ sQlScHeMaNaMe = MySchema ]
+{
+}
+---
+
+(source_file
+  (class_definition
+    (keyword_class)
+    (class_name
+      (identifier))
+    (class_keyword
+      (query_name))
+    (class_body)))
+
+===
 class keyword - SqlTableName with other keyword
 ===
 Class Test.SqlTableNameWithOther [ ClassType = Persistent, SqlTableName = MyTable ]

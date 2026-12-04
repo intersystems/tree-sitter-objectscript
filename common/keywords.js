@@ -124,7 +124,7 @@ module.exports = {
       /(?:LegacyInstanceContext|SqlRowIdPrivate|ProcedureBlock|DdlAllowed|Deprecated|NoExtent|Abstract|Hidden|Final|NoContext)/i,
     ),
   _class_sql_name_keyword: ($) =>
-    seq(/(?:SqlRowIdName|SqlTableName)/i, '=', alias(choice($.sql_id, $.string_literal), $.query_name)),
+    seq(/(?:SqlRowIdName|SqlSchemaName|SqlTableName)/i, '=', alias(choice($.sql_id, $.string_literal), $.query_name)),
   _class_name_list_keyword: ($) =>
     prec.right(seq(
       /(?:ConstraintClass|ProjectionClass|PropertyClass|CompileAfter|TriggerClass|DependsOn|IndexClass|QueryClass|MemberSuper)/i,
