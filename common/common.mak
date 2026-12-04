@@ -3,7 +3,7 @@ $(error Windows is not supported)
 endif
 
 HOMEPAGE_URL := https://github.com/intersystems/tree-sitter-objectscript
-VERSION := 2.0.1
+VERSION := 2.0.2
 
 # repository
 SRC_DIR := src

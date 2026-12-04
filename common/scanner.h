@@ -1797,7 +1797,11 @@ ObjectScript_Core_Scanner_scan(struct ObjectScript_Core_Scanner *scanner,
             if (len < sizeof(ident) / sizeof(ident[0])) ident[len++] = lexer->lookahead;
             advance(lexer);
         }
-        if (is_statement_or_class_keyword(ident, len)) {
+        // The second word only starts a command if it is followed by
+        // whitespace, a postconditional, or end of line; otherwise it is an
+        // argument (e.g. the `i` in `f i=1:1:10`).
+        if (is_statement_or_class_keyword(ident, len) &&
+            (iswspace(lexer->lookahead) || lexer->lookahead == ':' || lexer->eof(lexer))) {
             lexer->result_symbol = TAG;
             scanner->terminated_newline = false;
             return true;
