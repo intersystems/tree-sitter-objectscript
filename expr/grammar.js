@@ -795,7 +795,7 @@ module.exports = grammar({
               /\$ZDC(HAR)?/i,
               /\$ZEXP/i,
               /\$ZH(EX)?/i,
-              /\$ZI(SWIDE)/i,
+              /\$ZI(SWIDE)?/i,
               /\$ZLC(HAR)?/i,
               /\$ZLN/i,
               /\$ZLOG/i,
