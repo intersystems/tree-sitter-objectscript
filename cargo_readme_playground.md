@@ -20,3 +20,6 @@ For full class-file parsing (`objectscript_udl`), use the
 
 For full routine parsing (`objectscript_routine`), use the
 `tree-sitter-objectscript-routine` crate.
+
+For expression parsing (`objectscript_expr`), use the
+`tree-sitter-objectscript-expr` crate.

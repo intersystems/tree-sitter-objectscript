@@ -19,5 +19,8 @@ If you want the routine grammar (`objectscript_routine`), use
 If you want the playground/snippet grammar (`objectscript`), use
 `tree-sitter-objectscript-playground`.
 
+If you want the expression grammar (`objectscript_expr`), use
+`tree-sitter-objectscript-expr`.
+
 See [docs.rs/tree-sitter-objectscript](https://docs.rs/tree-sitter-objectscript/latest/tree_sitter_objectscript/)
 for API details and examples.

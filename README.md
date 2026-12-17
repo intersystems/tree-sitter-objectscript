@@ -5,6 +5,7 @@
 [![crates-udl][crates-udl]](https://crates.io/crates/tree-sitter-objectscript)
 [![crates-routine][crates-routine]](https://crates.io/crates/tree-sitter-objectscript-routine)
 [![crates-playground][crates-playground]](https://crates.io/crates/tree-sitter-objectscript-playground)
+[![crates-expr][crates-expr]](https://crates.io/crates/tree-sitter-objectscript-expr)
 [![pypi][pypi]](https://pypi.org/project/tree-sitter-objectscript/)
 
 Tree-sitter grammars for InterSystems ObjectScript.
@@ -31,6 +32,7 @@ Grammar extension graph:
   - `tree-sitter-objectscript` (UDL grammar)
   - `tree-sitter-objectscript-routine` (routine grammar)
   - `tree-sitter-objectscript-playground` (playground grammar)
+  - `tree-sitter-objectscript-expr` (expression grammar)
 
 ## Bindings
 
@@ -40,7 +42,7 @@ Language bindings are available under `bindings/`:
 - Go: `bindings/go`
 - Node.js: `bindings/node`
 - Python: `bindings/python`
-- Rust: `bindings/rust`, `bindings/rust-routine`, and `bindings/rust-playground`
+- Rust: `bindings/rust`, `bindings/rust-routine`, `bindings/rust-playground`, and `bindings/rust-expr`
 - Swift: `bindings/swift`
 
 Quick binding checks from repo root:
@@ -60,8 +62,8 @@ swift test
 make test
 ```
 
-The routine and playground Rust crates are staged from `bindings/rust-routine` and
-`bindings/rust-playground` via helper scripts. See
+The routine, playground, and expr Rust crates are staged from `bindings/rust-routine`,
+`bindings/rust-playground`, and `bindings/rust-expr` via helper scripts. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for the current local build workflow.
 
 For Node bindings specifically, `.nvmrc` pins the expected Node version.
@@ -428,4 +430,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, workflow, query sync, and bind
 [crates-udl]: https://img.shields.io/crates/v/tree-sitter-objectscript?logo=rust
 [crates-routine]: https://img.shields.io/crates/v/tree-sitter-objectscript-routine?logo=rust
 [crates-playground]: https://img.shields.io/crates/v/tree-sitter-objectscript-playground?logo=rust
+[crates-expr]: https://img.shields.io/crates/v/tree-sitter-objectscript-expr?logo=rust
 [pypi]: https://img.shields.io/pypi/v/tree-sitter-objectscript?logo=pypi&logoColor=ffd242
