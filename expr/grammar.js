@@ -334,6 +334,43 @@ const dollar_functions = {
   zversion: /\$ZV(ERSION)?/i,
 };
 
+// Built-in $functions whose arguments need a dedicated rule, grouped by that
+// rule. They follow the same keyword_<name> conventions as dollar_functions.
+const dollar_list_functions = {
+  dollar_list: /\$LI(ST)?/i,
+  listupdate: /\$L(U|ISTUPDATE)/i,
+};
+const dollar_pos_functions = {
+  listget: /\$L(G|ISTGET)/i,
+  piece: /\$P(IECE)?/i,
+  extract: /\$E(XTRACT)?/i,
+  wextract: /\$WE(XTRACT)?/i,
+};
+const dollar_method_functions = {
+  dollar_method: /\$METHOD/i,
+  zobjmethod: /\$ZOBJMETHOD/i,
+  dollar_classmethod: /\$CLASSMETHOD/i,
+  zobjclassmethod: /\$ZOBJCLASSMETHOD/i,
+};
+const special_dollar_functions = {
+  ...dollar_list_functions,
+  ...dollar_pos_functions,
+  ...dollar_method_functions,
+  case: /\$CASE/i,
+  dollar_select: /\$S(ELECT)?/i,
+  bitlogic: /\$BITLOGIC/i,
+  text: /\$T(EXT)?/i,
+  mvat: /\$MV(AT)?/i,
+};
+
+/**
+ * @param {GrammarSymbols<string>} $
+ * @param {Record<string, RegExp>} functions
+ */
+function dollar_keyword_choice($, functions) {
+  return choice(...Object.keys(functions).map((name) => $[`keyword_${name}`]));
+}
+
 /// <reference types="tree-sitter-cli/dsl" />
 // @ts-check
 const {
@@ -576,7 +613,7 @@ module.exports = grammar({
     _dollarsf: ($) =>
       prec.right(
         seq(
-          token(seq(/\$SYSTEM/i, token.immediate('.'))),
+          $.keyword_system,
           alias($._base_variable_immediate, $.class_name),
           token.immediate('.'),
           alias($._base_variable_immediate, $.method_name),
@@ -799,8 +836,7 @@ module.exports = grammar({
 
     _dollar_text: ($) =>
       seq(
-        // $T or $TEXT, followed by '(' with no space
-        token(seq(/\$T(EXT)?/i, token.immediate('('))),
+        $.keyword_text,
         $._text_line_ref,
         ')',
       ),
@@ -813,8 +849,7 @@ module.exports = grammar({
       ),
     _dollar_bitlogic: ($) =>
       seq(
-        /\$BITLOGIC/i,
-        token.immediate('('),
+        $.keyword_bitlogic,
         $._bitlogic_expression,
         optional(seq(',', $.expression)), // length/flags arg
         ')',
@@ -838,7 +873,7 @@ module.exports = grammar({
       ),
     _dollar_mv: ($) =>
       seq(
-        token(seq(/\$MV(AT)?/i, token.immediate('('))),
+        $.keyword_mvat,
         optional(
           build_function_arguments(choice($.method_arg, $.dollar_arg_opt)),
         ),
@@ -847,27 +882,27 @@ module.exports = grammar({
 
     _dollar_function: ($) =>
       seq(
-        choice(...Object.keys(dollar_functions).map((name) => $[`keyword_${name}`])),
+        dollar_keyword_choice($, dollar_functions),
         optional($._method_arg_list),
         ')',
       ),
     ...Object.fromEntries(
-      Object.entries(dollar_functions).map(([name, pattern]) => [
-        `keyword_${name}`,
-        (_) => token(seq(pattern, '(')),
-      ]),
+      Object.entries({...dollar_functions, ...special_dollar_functions}).map(
+        ([name, pattern]) => [`keyword_${name}`, (_) => token(seq(pattern, '('))],
+      ),
     ),
+    keyword_system: (_) => token(seq(/\$SYSTEM/i, token.immediate('.'))),
     _dollar_select: ($) =>
       prec.right(
         seq(
-          token(seq(/\$S(ELECT)?/i, token.immediate('('))),
+          $.keyword_dollar_select,
           commaSep1(seq($.dollar_arg_pair)),
           ')',
         ),
       ),
     _dollar_case: ($) =>
       seq(
-        token(seq(/\$CASE/i, token.immediate('('))),
+        $.keyword_case,
         $.expression,
         choice(
           seq(
@@ -884,29 +919,13 @@ module.exports = grammar({
       ),
     _dollar_list: ($) =>
       seq(
-        token(
-          seq(
-            choice(/\$LI(ST)?/i, /\$LISTUPDATE/i, /\$LU/i),
-            token.immediate('('),
-          ),
-        ),
+        dollar_keyword_choice($, dollar_list_functions),
         $._dollar_list_args,
         ')',
       ),
     _built_in_func_with_pos_options: ($) =>
       seq(
-        token(
-          seq(
-            choice(
-              /\$LISTGET/i,
-              /\$LG/i,
-              /\$P(IECE)?/i,
-              /\$E(XTRACT)?/i,
-              /\$WE(XTRACT)?/i,
-            ),
-            token.immediate('('),
-          ),
-        ),
+        dollar_keyword_choice($, dollar_pos_functions),
         optional($._dollar_pos_method_arg_list),
         ')',
       ),
@@ -929,8 +948,7 @@ module.exports = grammar({
 
     _dollar_method: ($) =>
       seq(
-        token(choice(/\$(ZOBJ)?METHOD/i, /\$(ZOBJ)?CLASSMETHOD/i)),
-        token.immediate('('),
+        dollar_keyword_choice($, dollar_method_functions),
         optional($._method_arg_list),
         ')',
       ),

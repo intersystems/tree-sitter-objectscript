@@ -1133,24 +1133,8 @@
         "type": "SEQ",
         "members": [
           {
-            "type": "TOKEN",
-            "content": {
-              "type": "SEQ",
-              "members": [
-                {
-                  "type": "PATTERN",
-                  "value": "\\$SYSTEM",
-                  "flags": "i"
-                },
-                {
-                  "type": "IMMEDIATE_TOKEN",
-                  "content": {
-                    "type": "STRING",
-                    "value": "."
-                  }
-                }
-              ]
-            }
+            "type": "SYMBOL",
+            "name": "keyword_system"
           },
           {
             "type": "ALIAS",
@@ -2814,24 +2798,8 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "TOKEN",
-          "content": {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "PATTERN",
-                "value": "\\$T(EXT)?",
-                "flags": "i"
-              },
-              {
-                "type": "IMMEDIATE_TOKEN",
-                "content": {
-                  "type": "STRING",
-                  "value": "("
-                }
-              }
-            ]
-          }
+          "type": "SYMBOL",
+          "name": "keyword_text"
         },
         {
           "type": "SYMBOL",
@@ -2873,16 +2841,8 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "PATTERN",
-          "value": "\\$BITLOGIC",
-          "flags": "i"
-        },
-        {
-          "type": "IMMEDIATE_TOKEN",
-          "content": {
-            "type": "STRING",
-            "value": "("
-          }
+          "type": "SYMBOL",
+          "name": "keyword_bitlogic"
         },
         {
           "type": "SYMBOL",
@@ -3014,24 +2974,8 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "TOKEN",
-          "content": {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "PATTERN",
-                "value": "\\$MV(AT)?",
-                "flags": "i"
-              },
-              {
-                "type": "IMMEDIATE_TOKEN",
-                "content": {
-                  "type": "STRING",
-                  "value": "("
-                }
-              }
-            ]
-          }
+          "type": "SYMBOL",
+          "name": "keyword_mvat"
         },
         {
           "type": "CHOICE",
@@ -7602,6 +7546,281 @@
         ]
       }
     },
+    "keyword_dollar_list": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$LI(ST)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_listupdate": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$L(U|ISTUPDATE)",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_listget": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$L(G|ISTGET)",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_piece": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$P(IECE)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_extract": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$E(XTRACT)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_wextract": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$WE(XTRACT)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_dollar_method": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$METHOD",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_zobjmethod": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$ZOBJMETHOD",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_dollar_classmethod": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$CLASSMETHOD",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_zobjclassmethod": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$ZOBJCLASSMETHOD",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_case": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$CASE",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_dollar_select": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$S(ELECT)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_bitlogic": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$BITLOGIC",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_text": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$T(EXT)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_mvat": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$MV(AT)?",
+            "flags": "i"
+          },
+          {
+            "type": "STRING",
+            "value": "("
+          }
+        ]
+      }
+    },
+    "keyword_system": {
+      "type": "TOKEN",
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "PATTERN",
+            "value": "\\$SYSTEM",
+            "flags": "i"
+          },
+          {
+            "type": "IMMEDIATE_TOKEN",
+            "content": {
+              "type": "STRING",
+              "value": "."
+            }
+          }
+        ]
+      }
+    },
     "_dollar_select": {
       "type": "PREC_RIGHT",
       "value": 0,
@@ -7609,24 +7828,8 @@
         "type": "SEQ",
         "members": [
           {
-            "type": "TOKEN",
-            "content": {
-              "type": "SEQ",
-              "members": [
-                {
-                  "type": "PATTERN",
-                  "value": "\\$S(ELECT)?",
-                  "flags": "i"
-                },
-                {
-                  "type": "IMMEDIATE_TOKEN",
-                  "content": {
-                    "type": "STRING",
-                    "value": "("
-                  }
-                }
-              ]
-            }
+            "type": "SYMBOL",
+            "name": "keyword_dollar_select"
           },
           {
             "type": "SEQ",
@@ -7674,24 +7877,8 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "TOKEN",
-          "content": {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "PATTERN",
-                "value": "\\$CASE",
-                "flags": "i"
-              },
-              {
-                "type": "IMMEDIATE_TOKEN",
-                "content": {
-                  "type": "STRING",
-                  "value": "("
-                }
-              }
-            ]
-          }
+          "type": "SYMBOL",
+          "name": "keyword_case"
         },
         {
           "type": "SYMBOL",
@@ -7881,39 +8068,17 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "TOKEN",
-          "content": {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "CHOICE",
-                "members": [
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$LI(ST)?",
-                    "flags": "i"
-                  },
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$LISTUPDATE",
-                    "flags": "i"
-                  },
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$LU",
-                    "flags": "i"
-                  }
-                ]
-              },
-              {
-                "type": "IMMEDIATE_TOKEN",
-                "content": {
-                  "type": "STRING",
-                  "value": "("
-                }
-              }
-            ]
-          }
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "keyword_dollar_list"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_listupdate"
+            }
+          ]
         },
         {
           "type": "SYMBOL",
@@ -7929,49 +8094,25 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "TOKEN",
-          "content": {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "CHOICE",
-                "members": [
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$LISTGET",
-                    "flags": "i"
-                  },
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$LG",
-                    "flags": "i"
-                  },
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$P(IECE)?",
-                    "flags": "i"
-                  },
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$E(XTRACT)?",
-                    "flags": "i"
-                  },
-                  {
-                    "type": "PATTERN",
-                    "value": "\\$WE(XTRACT)?",
-                    "flags": "i"
-                  }
-                ]
-              },
-              {
-                "type": "IMMEDIATE_TOKEN",
-                "content": {
-                  "type": "STRING",
-                  "value": "("
-                }
-              }
-            ]
-          }
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "keyword_listget"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_piece"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_extract"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_wextract"
+            }
+          ]
         },
         {
           "type": "CHOICE",
@@ -8107,29 +8248,25 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "TOKEN",
-          "content": {
-            "type": "CHOICE",
-            "members": [
-              {
-                "type": "PATTERN",
-                "value": "\\$(ZOBJ)?METHOD",
-                "flags": "i"
-              },
-              {
-                "type": "PATTERN",
-                "value": "\\$(ZOBJ)?CLASSMETHOD",
-                "flags": "i"
-              }
-            ]
-          }
-        },
-        {
-          "type": "IMMEDIATE_TOKEN",
-          "content": {
-            "type": "STRING",
-            "value": "("
-          }
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "keyword_dollar_method"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_zobjmethod"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_dollar_classmethod"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "keyword_zobjclassmethod"
+            }
+          ]
         },
         {
           "type": "CHOICE",

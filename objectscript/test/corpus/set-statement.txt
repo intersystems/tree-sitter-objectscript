@@ -30,6 +30,7 @@ Set Statement
               (objectscript_identifier))))
         (expression
           (system_defined_function
+            (keyword_dollar_select)
             (dollar_arg_pair
               (expression
                 (lvn
@@ -121,6 +122,7 @@ Set with Indirection
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_text)
             (line_ref
               (indirection
                 (expression
@@ -157,10 +159,12 @@ Set with Indirection
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_text)
             (line_ref
               (indirection
                 (expression
                   (system_defined_function
+                    (keyword_piece)
                     (method_arg
                       (expression
                         (lvn
@@ -173,6 +177,7 @@ Set with Indirection
                         (numeric_literal))))))
               (routine_ref
                 (system_defined_function
+                  (keyword_piece)
                   (method_arg
                     (expression
                       (lvn
@@ -365,6 +370,7 @@ Valid statements, mixed
                     (method_arg
                       (expression
                         (system_defined_function
+                          (keyword_listget)
                           (method_arg
                             (expression
                               (lvn
@@ -403,6 +409,7 @@ Valid statements, mixed
                       (method_arg
                         (expression
                           (system_defined_function
+                            (keyword_listget)
                             (method_arg
                               (expression
                                 (lvn
@@ -430,6 +437,7 @@ Valid statements, mixed
                 (method_arg
                   (expression
                     (system_defined_function
+                      (keyword_listget)
                       (method_arg
                         (expression
                           (lvn
@@ -614,6 +622,7 @@ set command $s
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_dollar_select)
             (dollar_arg_pair
               (expression
                 (lvn

@@ -28,6 +28,7 @@ TAG
               (objectscript_identifier)))
           (expression
             (system_defined_function
+              (keyword_dollar_select)
               (dollar_arg_pair
                 (expression
                   (lvn
@@ -414,11 +415,13 @@ Trap
         (keyword_quit)
         (expression
           (system_defined_function
+            (keyword_dollar_select)
             (dollar_arg_pair
               (expression
                 (system_defined_variable))
               (expression
                 (system_defined_function
+                  (keyword_system)
                   (class_name
                     (objectscript_identifier))
                   (method_name
@@ -429,6 +432,7 @@ Trap
                 (numeric_literal))
               (expression
                 (system_defined_function
+                  (keyword_system)
                   (class_name
                     (objectscript_identifier))
                   (method_name
@@ -455,8 +459,10 @@ Trap
               (objectscript_identifier)))
           (expression
             (system_defined_function
+              (keyword_case)
               (expression
                 (system_defined_function
+                  (keyword_piece)
                   (method_arg
                     (expression
                       (system_defined_variable)))
@@ -490,6 +496,7 @@ Trap
               (objectscript_identifier)))
           (expression
             (system_defined_function
+              (keyword_dollar_method)
               (method_arg
                 (expression
                   (class_method_call
