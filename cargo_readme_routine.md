@@ -19,5 +19,8 @@ For class-file parsing (`objectscript_udl`), use the
 For playground/snippet parsing (`objectscript`), use the
 `tree-sitter-objectscript-playground` crate.
 
+For expression parsing (`objectscript_expr`), use the
+`tree-sitter-objectscript-expr` crate.
+
 See [docs.rs/tree-sitter-objectscript-routine](https://docs.rs/tree-sitter-objectscript-routine/latest/tree_sitter_objectscript_routine/)
 for API details and examples.

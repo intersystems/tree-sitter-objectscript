@@ -7,6 +7,7 @@ $LISTTOSTRING(list)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (lvn
@@ -21,6 +22,7 @@ $LTS(list)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (lvn
@@ -35,6 +37,7 @@ $LISTTOSTRING(list,",")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (lvn
@@ -52,6 +55,7 @@ $LISTTOSTRING(list,delim,flag)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (lvn
@@ -74,6 +78,7 @@ $listtostring(myList)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (lvn
@@ -88,9 +93,11 @@ $LISTTOSTRING($LB("a","b","c"),"/")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (string_literal)))
@@ -113,6 +120,7 @@ $LISTTOSTRING(list,,1)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listtostring)
       (method_arg
         (expression
           (lvn
@@ -130,6 +138,7 @@ $LISTLENGTH(list)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listlength)
       (method_arg
         (expression
           (lvn
@@ -144,6 +153,7 @@ $LL(list)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listlength)
       (method_arg
         (expression
           (lvn
@@ -158,6 +168,7 @@ $listlength(myList)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listlength)
       (method_arg
         (expression
           (lvn
@@ -172,9 +183,11 @@ $LISTLENGTH($LB(1,2,3))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listlength)
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (numeric_literal)))
@@ -194,6 +207,7 @@ $LISTLENGTH(strVar)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listlength)
       (method_arg
         (expression
           (lvn
@@ -208,6 +222,7 @@ $LL(list)+1
 (source_file
   (expression
     (system_defined_function
+      (keyword_listlength)
       (method_arg
         (expression
           (lvn
@@ -225,6 +240,7 @@ $LISTUPDATE(list,1)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listupdate)
       (method_arg
         (expression
           (lvn
@@ -242,6 +258,7 @@ $LU(list,2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listupdate)
       (method_arg
         (expression
           (lvn
@@ -259,6 +276,7 @@ $LISTUPDATE(list,1,"newvalue")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listupdate)
       (method_arg
         (expression
           (lvn
@@ -279,6 +297,7 @@ $LISTUPDATE(list,1,"first",3,"third")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listupdate)
       (method_arg
         (expression
           (lvn
@@ -305,6 +324,7 @@ $listupdate(myList,2,val)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listupdate)
       (method_arg
         (expression
           (lvn
@@ -326,6 +346,7 @@ $LISTUPDATE(list,2,$LB("nested"))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listupdate)
       (method_arg
         (expression
           (lvn
@@ -336,6 +357,7 @@ $LISTUPDATE(list,2,$LB("nested"))
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (string_literal)))))))))
@@ -349,6 +371,7 @@ $LISTVALID(list)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listvalid)
       (method_arg
         (expression
           (lvn
@@ -363,6 +386,7 @@ $LV(list)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listvalid)
       (method_arg
         (expression
           (lvn
@@ -377,6 +401,7 @@ $listvalid(data)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listvalid)
       (method_arg
         (expression
           (lvn
@@ -391,9 +416,11 @@ $LISTVALID($LB(1,2,3))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listvalid)
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (numeric_literal)))
@@ -413,6 +440,7 @@ $LISTVALID("test")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listvalid)
       (method_arg
         (expression
           (string_literal))))))
@@ -426,6 +454,7 @@ $LISTVALID(x)=1
 (source_file
   (expression
     (system_defined_function
+      (keyword_listvalid)
       (method_arg
         (expression
           (lvn
@@ -443,6 +472,7 @@ $FNUMBER(num)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (lvn
@@ -457,6 +487,7 @@ $FN(num)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (lvn
@@ -471,6 +502,7 @@ $FNUMBER(123.456,",")
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (numeric_literal)))
@@ -487,6 +519,7 @@ $FNUMBER(num,".",2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (lvn
@@ -507,6 +540,7 @@ $fnumber(value,"P",2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (lvn
@@ -527,6 +561,7 @@ $FNUMBER(1234567.89,",",2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (numeric_literal)))
@@ -546,6 +581,7 @@ $FNUMBER(num,,4)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (lvn
@@ -563,6 +599,7 @@ $FNUMBER(-1234.56,"T",2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_fnumber)
       (method_arg
         (expression
           (numeric_literal)))
@@ -582,6 +619,7 @@ $LISTSAME(list1,list2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listsame)
       (method_arg
         (expression
           (lvn
@@ -600,6 +638,7 @@ $LS(list1,list2)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listsame)
       (method_arg
         (expression
           (lvn
@@ -618,6 +657,7 @@ $listsame(a,b)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listsame)
       (method_arg
         (expression
           (lvn
@@ -636,9 +676,11 @@ $LISTSAME($LB(1,2),$LB(1,2))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listsame)
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (numeric_literal)))
@@ -648,6 +690,7 @@ $LISTSAME($LB(1,2),$LB(1,2))
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (numeric_literal)))
@@ -664,6 +707,7 @@ $LISTSAME(x,y)=1
 (source_file
   (expression
     (system_defined_function
+      (keyword_listsame)
       (method_arg
         (expression
           (lvn
@@ -685,6 +729,7 @@ $NUMBER(num)
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn
@@ -699,6 +744,7 @@ $NUM(num)
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn
@@ -713,6 +759,7 @@ $NUMBER("123.45",".",",")
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (string_literal)))
@@ -732,6 +779,7 @@ $NUMBER(val,".",0,100)
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn
@@ -755,6 +803,7 @@ $number(value)
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn
@@ -769,6 +818,7 @@ $NUMBER("1,234.56",",.")
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (string_literal)))
@@ -785,6 +835,7 @@ $NUMBER(x,,1,10)
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn
@@ -805,6 +856,7 @@ $NUMBER(num,"",-100,100)
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn
@@ -828,6 +880,7 @@ $NUMBER(x)+1
 (source_file
   (expression
     (system_defined_function
+      (keyword_number)
       (method_arg
         (expression
           (lvn

@@ -30,6 +30,7 @@ Set Statement
               (objectscript_identifier))))
         (expression
           (system_defined_function
+            (keyword_dollar_select)
             (dollar_arg_pair
               (expression
                 (lvn
@@ -121,6 +122,7 @@ Set with Indirection
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_text)
             (line_ref
               (indirection
                 (expression
@@ -157,10 +159,12 @@ Set with Indirection
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_text)
             (line_ref
               (indirection
                 (expression
                   (system_defined_function
+                    (keyword_piece)
                     (method_arg
                       (expression
                         (lvn
@@ -173,6 +177,7 @@ Set with Indirection
                         (numeric_literal))))))
               (routine_ref
                 (system_defined_function
+                  (keyword_piece)
                   (method_arg
                     (expression
                       (lvn
@@ -263,6 +268,7 @@ Set With Indirection2
                 (objectscript_identifier)))
             (expression
               (system_defined_function
+                (keyword_order)
                 (method_arg
                   (expression
                     (indirection
@@ -357,12 +363,14 @@ Valid statements, mixed
                     (objectscript_identifier)))
                 (expression
                   (system_defined_function
+                    (keyword_zobjoid)
                     (method_arg
                       (expression
                         (string_literal)))
                     (method_arg
                       (expression
                         (system_defined_function
+                          (keyword_listget)
                           (method_arg
                             (expression
                               (lvn
@@ -373,6 +381,7 @@ Valid statements, mixed
                     (objectscript_identifier)))
                 (expression
                   (system_defined_function
+                    (keyword_zutil)
                     (method_arg
                       (expression
                         (numeric_literal)))
@@ -393,12 +402,14 @@ Valid statements, mixed
                       (objectscript_identifier)))
                   (expression
                     (system_defined_function
+                      (keyword_zobjoid)
                       (method_arg
                         (expression
                           (string_literal)))
                       (method_arg
                         (expression
                           (system_defined_function
+                            (keyword_listget)
                             (method_arg
                               (expression
                                 (lvn
@@ -419,12 +430,14 @@ Valid statements, mixed
           (set_argument
             (set_target
               (system_defined_function
+                (keyword_zobjoid)
                 (method_arg
                   (expression
                     (string_literal)))
                 (method_arg
                   (expression
                     (system_defined_function
+                      (keyword_listget)
                       (method_arg
                         (expression
                           (lvn
@@ -464,6 +477,7 @@ set arg relative method
                 (method_arg
                   (expression
                     (system_defined_function
+                      (keyword_increment)
                       (method_arg
                         (expression
                           (relative_dot_property
@@ -608,6 +622,7 @@ set command $s
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_dollar_select)
             (dollar_arg_pair
               (expression
                 (lvn

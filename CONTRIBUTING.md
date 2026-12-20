@@ -34,7 +34,8 @@ If you add a header under `common/`, list it in `tree-sitter.json`
 `external-files`, the `include` lists in `Cargo.toml` and
 `bindings/rust-*/Cargo.toml`, `package.json` `files`, the
 `rerun-if-changed` lines in `bindings/rust*/build.rs`, and the copy steps in
-`scripts/rust_routine_crate.sh` and `scripts/rust_playground_crate.sh`.
+`scripts/rust_routine_crate.sh`, `scripts/rust_playground_crate.sh`, and
+`scripts/rust_expr_crate.sh`.
 
 ## Grammar Workflow
 
@@ -126,7 +127,7 @@ make query
 
 Run from repository root.
 
-- Rust (UDL crate + staged routine/playground crates):
+- Rust (UDL crate + staged routine/playground/expr crates):
 
 ```bash
 cargo test --lib --package tree-sitter-objectscript
@@ -138,10 +139,13 @@ cargo build --manifest-path /tmp/tsroutine/Cargo.toml
 ./scripts/rust_playground_crate.sh stage /tmp/tsplayground
 cp objectscript/queries/highlights.scm /tmp/tsplayground/objectscript/queries/
 cargo build --manifest-path /tmp/tsplayground/Cargo.toml
+
+./scripts/rust_expr_crate.sh stage /tmp/tsexpr
+cargo build --manifest-path /tmp/tsexpr/Cargo.toml
 ```
 
 The root `Cargo.toml` only covers the published UDL crate
-(`tree-sitter-objectscript`). The routine and playground crates are staged from
+(`tree-sitter-objectscript`). The routine, playground, and expr crates are staged from
 their template directories before building or publishing. 
 
 - Python:

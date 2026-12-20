@@ -8,6 +8,7 @@ $LISTBUILD("Red")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal))))))
@@ -22,6 +23,7 @@ $LB("Red")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal))))))
@@ -36,6 +38,7 @@ $LISTBUILD("Red","Blue","Green")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -56,6 +59,7 @@ $LB("Red","Blue","Green")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -76,6 +80,7 @@ $LISTBUILD(1,2,3)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (numeric_literal)))
@@ -96,6 +101,7 @@ $LISTBUILD("Name",42,3.14)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -115,7 +121,8 @@ $LISTBUILD()
 
 (source_file
   (expression
-    (system_defined_function)))
+    (system_defined_function
+      (keyword_listbuild))))
 
 ==================================
 $LB with empty list
@@ -126,7 +133,8 @@ $LB()
 
 (source_file
   (expression
-    (system_defined_function)))
+    (system_defined_function
+      (keyword_listbuild))))
 
 ==================================
 $LISTBUILD with undefined first element
@@ -138,6 +146,7 @@ $LISTBUILD(,"second","third")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -155,6 +164,7 @@ $LISTBUILD("first",,"third")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -172,6 +182,7 @@ $LISTBUILD("first","second",)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -189,6 +200,7 @@ $LISTBUILD(,,"third",,)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal))))))
@@ -202,7 +214,8 @@ $LISTBUILD(,,,)
 
 (source_file
   (expression
-    (system_defined_function)))
+    (system_defined_function
+      (keyword_listbuild))))
 
 ==================================
 $LISTBUILD with variable elements
@@ -214,6 +227,7 @@ $LISTBUILD(name,age,city)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (lvn
@@ -237,6 +251,7 @@ $LISTBUILD(x+1,y*2,z-3)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (lvn
@@ -269,6 +284,7 @@ $listbuild("a","b","c")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -289,6 +305,7 @@ $lb("a","b","c")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -309,6 +326,7 @@ $ListBuild("a","b","c")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -329,9 +347,11 @@ $LISTBUILD($LB("inner1","inner2"),"outer")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (system_defined_function
+            (keyword_listbuild)
             (method_arg
               (expression
                 (string_literal)))
@@ -352,9 +372,11 @@ $LISTBUILD($PIECE(str,",",1),$LENGTH(str))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (system_defined_function
+            (keyword_piece)
             (method_arg
               (expression
                 (lvn
@@ -368,6 +390,7 @@ $LISTBUILD($PIECE(str,",",1),$LENGTH(str))
       (method_arg
         (expression
           (system_defined_function
+            (keyword_length)
             (method_arg
               (expression
                 (lvn
@@ -383,6 +406,7 @@ $LISTBUILD(firstName_" "_lastName,age)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (lvn
@@ -409,6 +433,7 @@ $LISTBUILD(arr(1),arr(2),arr(3))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (lvn
@@ -444,6 +469,7 @@ $LISTBUILD(^data(1),^data(2))
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (gvn
@@ -471,6 +497,7 @@ $LISTBUILD("","value","")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -491,6 +518,7 @@ $LISTBUILD("a","b")_$LISTBUILD("c","d")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -500,6 +528,7 @@ $LISTBUILD("a","b")_$LISTBUILD("c","d")
     (binary_operator)
     (expression
       (system_defined_function
+        (keyword_listbuild)
         (method_arg
           (expression
             (string_literal)))
@@ -517,6 +546,7 @@ $LISTBUILD("Hello, World!","Line1""Line2","Tab	here")
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (string_literal)))
@@ -536,7 +566,8 @@ $LISTBUILD(,)
 
 (source_file
   (expression
-    (system_defined_function)))
+    (system_defined_function
+      (keyword_listbuild))))
 
 ==================================
 $LISTBUILD with object property
@@ -548,6 +579,7 @@ $LISTBUILD(obj.Name,obj.Age)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (oref_chain_expr
@@ -577,6 +609,7 @@ $LISTBUILD(##class(Sample.Person).GetName(),##class(Sample.Person).GetAge())
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (class_method_call
@@ -608,6 +641,7 @@ $LISTBUILD($$MAXLEN,$$DEFAULT)
 (source_file
   (expression
     (system_defined_function
+      (keyword_listbuild)
       (method_arg
         (expression
           (extrinsic_function

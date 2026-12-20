@@ -564,6 +564,7 @@ Valid Lock Statement, with Global
         (timeout
           (expression
             (system_defined_function
+              (keyword_zutil)
               (method_arg
                 (expression
                   (numeric_literal)))
@@ -621,9 +622,11 @@ Valid Locktype system defined function
                   (system_defined_variable)))))
           (locktype
             (system_defined_function
+              (keyword_dollar_select)
               (dollar_arg_pair
                 (expression
                   (system_defined_function
+                    (keyword_get)
                     (method_arg
                       (expression
                         (lvn
@@ -663,6 +666,7 @@ Locktype empty string
         (timeout
           (expression
             (system_defined_function
+              (keyword_zutil)
               (method_arg
                 (expression
                   (lvn

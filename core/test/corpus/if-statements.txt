@@ -111,6 +111,7 @@ If Statements 1
                   (objectscript_identifier)))
               (expression
                 (system_defined_function
+                  (keyword_zconvert)
                   (method_arg
                     (expression
                       (macro_constant)))
@@ -295,6 +296,7 @@ If Statements 3
         (expression
           (expression
             (system_defined_function
+              (keyword_extract)
               (method_arg
                 (expression
                   (lvn
@@ -809,12 +811,14 @@ If statements, built in funcs, byref
                       (objectscript_identifier)))
                   (expression
                     (system_defined_function
+                      (keyword_zobjoid)
                       (method_arg
                         (expression
                           (string_literal)))
                       (method_arg
                         (expression
                           (system_defined_function
+                            (keyword_listget)
                             (method_arg
                               (expression
                                 (lvn
@@ -825,6 +829,7 @@ If statements, built in funcs, byref
                       (objectscript_identifier)))
                   (expression
                     (system_defined_function
+                      (keyword_zutil)
                       (method_arg
                         (expression
                           (numeric_literal)))
@@ -845,12 +850,14 @@ If statements, built in funcs, byref
                         (objectscript_identifier)))
                     (expression
                       (system_defined_function
+                        (keyword_zobjoid)
                         (method_arg
                           (expression
                             (string_literal)))
                         (method_arg
                           (expression
                             (system_defined_function
+                              (keyword_listget)
                               (method_arg
                                 (expression
                                   (lvn
@@ -871,12 +878,14 @@ If statements, built in funcs, byref
             (set_argument
               (set_target
                 (system_defined_function
+                  (keyword_zobjoid)
                   (method_arg
                     (expression
                       (string_literal)))
                   (method_arg
                     (expression
                       (system_defined_function
+                        (keyword_listget)
                         (method_arg
                           (expression
                             (lvn
@@ -911,9 +920,11 @@ If + built in + set, valid
         (keyword_if)
         (expression
           (system_defined_function
+            (keyword_dollar_select)
             (dollar_arg_pair
               (expression
                 (system_defined_function
+                  (keyword_ascii)
                   (method_arg
                     (expression
                       (lvn
@@ -926,6 +937,7 @@ If + built in + set, valid
             (dollar_arg_pair
               (expression
                 (system_defined_function
+                  (keyword_ascii)
                   (method_arg
                     (expression
                       (lvn
@@ -938,6 +950,7 @@ If + built in + set, valid
             (dollar_arg_pair
               (expression
                 (system_defined_function
+                  (keyword_ascii)
                   (method_arg
                     (expression
                       (lvn
@@ -950,6 +963,7 @@ If + built in + set, valid
             (dollar_arg_pair
               (expression
                 (system_defined_function
+                  (keyword_ascii)
                   (method_arg
                     (expression
                       (lvn
@@ -964,6 +978,7 @@ If + built in + set, valid
                 (numeric_literal))
               (expression
                 (system_defined_function
+                  (keyword_ascii)
                   (method_arg
                     (expression
                       (lvn
@@ -989,9 +1004,11 @@ If + built in + set, valid
                                 (numeric_literal))))))))))
               (expression
                 (system_defined_function
+                  (keyword_listupdate)
                   (method_arg
                     (expression
                       (system_defined_function
+                        (keyword_get)
                         (method_arg
                           (expression
                             (gvn
@@ -1011,6 +1028,7 @@ If + built in + set, valid
                   (dollar_arg_pair
                     (expression
                       (system_defined_function
+                        (keyword_ascii)
                         (method_arg
                           (expression
                             (lvn
@@ -1028,6 +1046,7 @@ If + built in + set, valid
                   (dollar_arg_pair
                     (expression
                       (system_defined_function
+                        (keyword_ascii)
                         (method_arg
                           (expression
                             (lvn
@@ -1045,6 +1064,7 @@ If + built in + set, valid
                   (dollar_arg_pair
                     (expression
                       (system_defined_function
+                        (keyword_ascii)
                         (method_arg
                           (expression
                             (lvn
@@ -1062,6 +1082,7 @@ If + built in + set, valid
                   (dollar_arg_pair
                     (expression
                       (system_defined_function
+                        (keyword_ascii)
                         (method_arg
                           (expression
                             (lvn
@@ -1079,6 +1100,7 @@ If + built in + set, valid
                   (dollar_arg_pair
                     (expression
                       (system_defined_function
+                        (keyword_ascii)
                         (method_arg
                           (expression
                             (lvn
@@ -1208,9 +1230,11 @@ If statement, valid with multiple lines of comments and a block
             (objectscript_identifier)))
         (expression
           (system_defined_function
+            (keyword_data)
             (method_arg
               (expression
                 (system_defined_function
+                  (keyword_zobjval)
                   (method_arg
                     (expression
                       (lvn

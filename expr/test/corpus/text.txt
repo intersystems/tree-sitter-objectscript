@@ -7,6 +7,7 @@ Valid Text function
 (source_file
   (expression
     (system_defined_function
+      (keyword_text)
       (numeric_literal))))
 
 ====
@@ -18,10 +19,12 @@ Valid Text with indirection
 (source_file
   (expression
     (system_defined_function
+      (keyword_text)
       (line_ref
         (indirection
           (expression
             (system_defined_function
+              (keyword_piece)
               (method_arg
                 (expression
                   (lvn
@@ -34,6 +37,7 @@ Valid Text with indirection
                   (numeric_literal))))))
         (routine_ref
           (system_defined_function
+            (keyword_piece)
             (method_arg
               (expression
                 (lvn
