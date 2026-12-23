@@ -9141,9 +9141,19 @@
       "flags": "i"
     },
     "keyword_pound_elseif": {
-      "type": "PATTERN",
-      "value": "\\#elseif",
-      "flags": "i"
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "PATTERN",
+          "value": "\\#elseif",
+          "flags": "i"
+        },
+        {
+          "type": "PATTERN",
+          "value": "\\#elif",
+          "flags": "i"
+        }
+      ]
     },
     "keyword_pound_ifdef": {
       "type": "PATTERN",
