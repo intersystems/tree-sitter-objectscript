@@ -841,7 +841,7 @@ static bool ObjectScript_Core_Scanner_lex_pound_if_special_case(TSLexer *lexer) 
             lexer->result_symbol = POUND_IF_SPECIAL_CASE;
             return true;
           }
-        } else if (ascii_upper_eq(directive, len, "ELSEIF")) {
+        } else if (ascii_upper_eq(directive, len, "ELSEIF") || ascii_upper_eq(directive, len, "ELIF")) {
           if (depth == 0) return false;
           if (depth == 1) {
             while (lexer->lookahead== ' ' || lexer->lookahead== '\t') {
