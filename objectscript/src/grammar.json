@@ -19401,6 +19401,40 @@
             {
               "type": "SYMBOL",
               "name": "_method_call"
+            },
+            {
+              "type": "ALIAS",
+              "content": {
+                "type": "SYMBOL",
+                "name": "relative_dot_property"
+              },
+              "named": true,
+              "value": "relative_dot_method"
+            },
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "SYMBOL",
+                  "name": "class_ref"
+                },
+                {
+                  "type": "IMMEDIATE_TOKEN",
+                  "content": {
+                    "type": "STRING",
+                    "value": "."
+                  }
+                },
+                {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "SYMBOL",
+                    "name": "_member_name"
+                  },
+                  "named": true,
+                  "value": "method_name"
+                }
+              ]
             }
           ]
         },
