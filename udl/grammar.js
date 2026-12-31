@@ -276,9 +276,19 @@ module.exports = define_grammar(objectscript_core, {
         ),
         $._reset_method_kind,
       ),
-
     call_method: ($) =>
-      seq($._is_call_method, '{', choice($.routine_tag_call, $._method_call), '}'),
+      seq($._is_call_method, '{',
+        choice(
+          $.routine_tag_call,
+          $._method_call,
+          alias($.relative_dot_property, $.relative_dot_method),
+          seq(
+            $.class_ref,
+            token.immediate('.'),
+            alias($._member_name, $.method_name),
+          ),
+        ),
+        '}'),
 
     expression_method: ($) =>
       seq($._is_expression_method, '{', optional($.expression), '}'),
